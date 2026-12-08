@@ -179,6 +179,36 @@ blockquote p {
   font-size: 14px;
 }
 
+.packet {
+  margin-top: 36px;
+  padding: 22px 22px 24px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--sky-deep);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.packet .section-lead { margin-top: 0; }
+
+.packet p + p { margin-top: 10px; }
+
+.packet a:not(.button) { color: var(--sky); font-weight: 700; }
+
+.button {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 18px;
+  background: var(--navy);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+}
+
+.button:hover,
+.button:focus-visible { background: var(--sky-deep); }
+
 .section-lead {
   margin: -4px 0 18px;
   color: var(--muted);
