@@ -26,6 +26,6 @@ Say what a new hire should see. The agent edits these files.
 
 ## Publishing
 
-The live page is [https://chat-blip.github.io/devoted-onboarding/](https://chat-blip.github.io/devoted-onboarding/).
+The live page is [https://on.devoteddentalgroup.com](https://on.devoteddentalgroup.com).
 
-`on.devoteddentalgroup.com` is not connected yet. That name is a DNS record in the domain account. Do not point it at the dental dashboard server, and do not copy server keys into this repo.
+That name points at this project only. Do not point it at the dental dashboard server, and do not copy server keys into this repo.
