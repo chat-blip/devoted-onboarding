@@ -26,4 +26,6 @@ Say what a new hire should see. The agent edits these files.
 
 ## Publishing
 
-The name `on.devoteddentalgroup.com` is not pointed at this project yet. Do not copy server keys into this repo. Publishing stays a separate step so this site cannot restart the dental dashboard.
+The live page is [https://chat-blip.github.io/devoted-onboarding/](https://chat-blip.github.io/devoted-onboarding/).
+
+`on.devoteddentalgroup.com` is not connected yet. That name is a DNS record in the domain account. Do not point it at the dental dashboard server, and do not copy server keys into this repo.
