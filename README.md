@@ -8,8 +8,8 @@ This project is separate from the dental dashboard (`auth.devoteddentalgroup.com
 
 Use **Cursor (Grok Build)**, signed in as `rm@devoteddentalgroup.com`.
 
-1. Accept the GitHub invite that was sent to that email.
-2. In Cursor, sign in with that same email. When Cursor asks for GitHub, use the GitHub account you just accepted.
+1. Use a GitHub account whose email is `rm@devoteddentalgroup.com`. Send the GitHub username to Nawras so he can add you as admin. GitHub will then email you an invite. Accept it.
+2. In Cursor, sign in with `rm@devoteddentalgroup.com`. When Cursor asks for GitHub, sign in with that same GitHub account.
 3. Clone this repo: `chat-blip/devoted-onboarding`.
 4. Open the folder and tell the agent what to change. Start with:
 
